@@ -50,6 +50,6 @@ No MCP support? [The REST API](examples/rest-api.md) works from anything that ca
 - Product: [suitedforit.com](https://suitedforit.com) - an interview in your first month, or your money back
 - Docs: [suitedforit.com/docs/mcp](https://suitedforit.com/docs/mcp)
 - Official MCP Registry: `com.suitedforit/suited` · [Smithery](https://smithery.ai/servers/suited/suited)
-- Sister repo: [ats-cv-render](https://github.com/suitedforit/ats-cv-render) - our open-source ATS-safe CV renderer
+- Sister repo: [ats-cv-render](https://github.com/bf6shorts-boop/ats-cv-render) - our open-source ATS-safe CV renderer
 
 MIT © Suited
